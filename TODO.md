@@ -1,4 +1,4 @@
-## Vector DB support:
+## Vector DB support
 
 1. ChromaDB
 2. Weaviate
@@ -9,7 +9,7 @@
 1. Ollama
 2. Hugggingface
 
-# Misc
+## Misc
 
 1. Packaging
 2. Publish to PyPi
