@@ -14,3 +14,6 @@
 1. Packaging
 2. Publish to PyPi
 3. Integrated Search functionality
+4. Documentation
+
+## Tests
